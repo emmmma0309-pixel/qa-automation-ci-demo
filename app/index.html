@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Management — QA Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page" style="max-width: 520px">
+      <div class="card">
+        <div class="header-row">
+          <div>
+            <h1>Task Management</h1>
+            <p class="subtitle" style="margin-bottom: 0">Add, complete, or remove tasks</p>
+          </div>
+          <button type="button" id="logout-btn" class="btn-secondary">Logout</button>
+        </div>
+        <form id="task-form" class="task-form" novalidate>
+          <input
+            type="text"
+            id="task-name"
+            name="task-name"
+            placeholder="New task"
+            aria-label="Task name"
+          />
+          <button type="submit" class="btn">Add</button>
+        </form>
+        <div id="task-message" class="msg error" hidden role="alert"></div>
+        <p id="task-empty" class="empty-hint" hidden>No tasks yet. Add one above.</p>
+        <ul id="task-list" class="task-list" aria-label="Tasks"></ul>
+      </div>
+    </div>
+    <script src="js/task.js"></script>
+  </body>
+</html>

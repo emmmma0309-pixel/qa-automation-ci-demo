@@ -1,0 +1,15 @@
+{
+  "name": "qa-automation-ci-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Automation portfolio: Playwright + GitHub Actions CI/CD demo",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "start": "npx serve app -l 4173"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "serve": "^14.2.4"
+  }
+}
